@@ -275,6 +275,10 @@ their licence files beside them.
 
 ---
 
+## Build your own
+
+The smallest public example is [minotauris-extension-starter](https://github.com/RickyFFYT/minotauris-extension-starter): a view, one MCP tool and one skill, with no dependencies. It is the place to start if you want to build a Minotauris extension.
+
 ## More
 
 **[docs/ENGINE-LEVERAGE.md](docs/ENGINE-LEVERAGE.md)** — what this surface becomes on the
